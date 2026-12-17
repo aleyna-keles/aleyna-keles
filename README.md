@@ -1,4 +1,4 @@
-# Merhaba, ben Aleyna 👋
+# Aleyna Keleş
 
 Ankara'da yaşayan bir **SEO & GEO uzmanıyım.** Yaklaşık 5 yıldır dijital pazarlamanın içindeyim: arama motoru optimizasyonu, yapay zekâ aramalarında görünürlük (GEO), içerik stratejisi, reklam ve sosyal medya.
 
@@ -8,10 +8,9 @@ Son dönemde yapay zekâ ile kendi ürünlerimi de geliştiriyorum. Buradaki pro
 
 | Proje | Ne? | Durum |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/aleyna-keles/catmin/main/assets/catmin-ikon.png" width="28" align="center"> [**Catmin**](https://github.com/aleyna-keles/catmin) | Tarayıcıda yaşayan kedi web asistanı — Chrome eklentisi | Yayında |
-| <img src="https://raw.githubusercontent.com/aleyna-keles/fiti-fiti-tunali/main/assets/fiti-fiti-tunali-ikon.png" width="28" align="center"> [**Fıtı Fıtı Tunalı**](https://github.com/aleyna-keles/fiti-fiti-tunali) | Ankara mekân ve deneyim rehberi — site, Instagram, YouTube | Yayında |
-| [**Katlanabilir Telefon Oyunları**](https://github.com/aleyna-keles/katlanabilir-telefon-oyunlari) | Telefonu katlamanın oyunun parçası olduğu mini oyun serisi | Tasarım aşamasında |
-| [**SEO & GEO Portföyü**](https://github.com/aleyna-keles/seo-geo-portfoy) | SEO ve GEO çalışma yaklaşımım | Güncelleniyor |
+| [**Catmin**](https://github.com/aleyna-keles/catmin) | Tarayıcıda yaşayan kedi web asistanı — Chrome eklentisi · [Chrome Web Mağazası](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach) | Yayında (sürüm 2.29.0) |
+| [**Fıtı Fıtı Tunalı**](https://fitifititunali.com) | Ankara mekân ve etkinlik rehberi — Tunalı rehber serisi yayında | Yayında |
+| [**Cleanna**](https://cleanna.co) | SEO, GEO ve dijital işlerini yürüttüğüm cilt bakım markası | Aktif |
 
 ### 🏅 Sertifikalar
 
