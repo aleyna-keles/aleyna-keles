@@ -8,7 +8,7 @@ Son dönemde yapay zekâ ile kendi ürünlerimi de geliştiriyorum. Buradaki pro
 
 | Proje | Ne? | Durum |
 |---|---|---|
-| [**Catmin**](https://github.com/aleyna-keles/catmin) | Tarayıcıda yaşayan kedi web asistanı — Chrome eklentisi · [Chrome Web Mağazası](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach) | Yayında |
+| [**Catmin**](https://github.com/aleyna-keles/catmin) | Tarayıcıda yaşayan kedi web asistanı — Chrome eklentisi · [Web sitesi](https://aleyna-keles.github.io/catmin/) · [Chrome Web Mağazası](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach) · [YouTube](https://www.youtube.com/@catminapp) | Yayında |
 | [**Fıtı Fıtı Tunalı**](https://fitifititunali.com) | Ankara mekân ve etkinlik rehberi — Tunalı rehber serisi yayında | Yayında |
 | [**Cleanna**](https://cleanna.co) | SEO, GEO ve dijital işlerini yürüttüğüm cilt bakım markası | Aktif |
 
